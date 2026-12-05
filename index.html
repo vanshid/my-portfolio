@@ -4,54 +4,238 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="color-scheme" content="dark" />
-<meta name="theme-color" content="#0A0A11" />
+<meta name="theme-color" content="#0B0B0C" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png" />
 <link rel="icon" href="favicon-16.png" sizes="16x16" type="image/png" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <title>Vanshi Dalal — Technical Product Manager</title>
-<meta name="description" content="Vanshi Dalal is a technical product manager working across e-commerce, enterprise SaaS and security infrastructure, currently shipping LLM search into a legacy membership platform." />
+<meta name="description" content="Vanshi Dalal is a technical product manager working across AI products, enterprise SaaS and platform engineering, currently shipping LLM search into a replatformed membership system." />
 <link rel="canonical" href="https://vanshid.space/" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Vanshi Dalal — Technical Product Manager" />
-<meta property="og:description" content="Five years across e-commerce, enterprise SaaS and security infrastructure. Currently shipping LLM search into a legacy membership platform." />
+<meta property="og:description" content="Product, with the engineering underneath. AI products, platform and enterprise SaaS." />
 <meta property="og:url" content="https://vanshid.space/" />
 <meta name="twitter:card" content="summary" />
 <meta name="twitter:title" content="Vanshi Dalal — Technical Product Manager" />
-<meta name="twitter:description" content="Five years across e-commerce, enterprise SaaS and security infrastructure. Currently shipping LLM search into a legacy membership platform." />
+<meta name="twitter:description" content="Product, with the engineering underneath. AI products, platform and enterprise SaaS." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 
-<canvas id="bg-field" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
 
-<header class="page">
-
-  <nav class="nav">
-    <span class="wordmark">Vanshi Dalal</span>
-    <span class="nav-links">
-      <a class="nav-link" href="vanshi_dalal_pm_resume.pdf" target="_blank" rel="noopener">resume</a>
-      <a class="nav-link" href="blog.html">blog</a>
-    </span>
-  </nav>
-
-  <div class="headline">
-    <h1>I <span id="cycle">ship</span> <br class="mobile-break">things that don't break.</h1>
-    <p class="sub">A product manager who owns the full arc — discovery, roadmap, delivery, and the metric that proves a launch actually worked. Strategic in thinking, precise in execution, technical by voice with internal teams.</p>
+<header class="masthead">
+  <div class="wrap masthead-row">
+    <a class="mark" href="index.html">Vanshi Dalal</a>
+    <span class="mast-meta mono hide-sm">Technical Product Manager</span>
+    <span class="mast-meta mono hide-md">Ahmedabad · Remote · <span id="clock">IST</span></span>
+    <nav class="mast-nav mono" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#notes">Notes</a>
+      <a href="blog.html">Writing</a>
+      <a href="vanshi_dalal_pm_resume.pdf" target="_blank" rel="noopener">Resume ↗</a>
+    </nav>
   </div>
-
-  <div class="stage" id="stage" aria-label="Drag or click a fragment to read more"></div>
-
-  <div class="console" id="console">
-    <span class="console-prompt">&gt;</span>
-    <span id="console-text">click a fragment to see what it does</span>
-    <span class="cursor">▍</span>
-  </div>
-
 </header>
+
+<main>
+
+  <section class="hero wrap">
+    <div class="hero-index mono reveal">
+      <span>Issue 05</span>
+      <span>Product / Platform / AI</span>
+    </div>
+    <h1 class="hero-title">
+      <span class="line reveal">Product,</span>
+      <span class="line reveal"><em>with the engineering</em></span>
+      <span class="line reveal">underneath.</span>
+    </h1>
+    <div class="hero-foot reveal">
+      <p class="hero-lede">Five years across enterprise SaaS, e-commerce engineering and security infrastructure — three of them writing production code before moving into product. I own the parts most PMs hand off: API contracts, data models, retrieval quality, cutover sequencing.</p>
+      <dl class="spec mono">
+        <div><dt>Now</dt><dd>Nexplay Secure</dd></div>
+        <div><dt>Shipping</dt><dd>LLM search, RAG</dd></div>
+        <div><dt>Before</dt><dd>Makse · Astound</dd></div>
+        <div><dt>Study</dt><dd>MBA, IIT Patna</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section wrap" id="work">
+    <header class="sec-head reveal">
+      <span class="sec-num mono">01</span>
+      <h2 class="sec-title">Work</h2>
+      <span class="sec-note mono">2021 — now</span>
+    </header>
+
+    <article class="job reveal">
+      <div class="job-meta mono">
+        <span>Sep 2025 — Present</span>
+        <span>Remote</span>
+      </div>
+      <div class="job-body">
+        <h3>Nexplay Secure <span>Technical Product Manager</span></h3>
+        <p class="job-ctx">Sports and membership platforms, cybersecurity and managed network infrastructure. US-based clients.</p>
+        <ul>
+          <li><b>Natural-language search</b> across membership, program and policy content — chunking strategy, metadata filters for member type and season, a golden-question regression suite before every release.</li>
+          <li><b>Confidence floor.</b> Below threshold, the system returns ranked links instead of a generated answer. A wrong answer about eligibility costs more than no answer.</li>
+          <li><b>Replatform, end to end.</b> Sequenced by member-facing risk, not module convenience — registration and renewals first, reporting and admin tooling last.</li>
+          <li><b>Integration contracts</b> — request shape, auth flows, field mappings, error semantics, idempotency on retries. Failure modes go into the spec.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job reveal">
+      <div class="job-meta mono">
+        <span>May 2024 — Sep 2025</span>
+        <span>Gurgaon</span>
+      </div>
+      <div class="job-body">
+        <h3>Makse Group <span>Technical Product Manager</span></h3>
+        <p class="job-ctx">Enterprise Finance and HCM applications on the Workday Marketplace.</p>
+        <ul>
+          <li><b>Two squads, full lifecycle</b> — roadmap, backlog, sprint delivery and release. Managed engineers, QA and design directly.</li>
+          <li><b>Automated approval workflows</b> with configurable cost-center rules and audit logging — a clear queue, escalation path and paper trail for payroll teams.</li>
+          <li><b>Research loop</b> — workflow shadowing, stakeholder interviews, funnel analysis on where approvals stalled. It shaped what we built, and what we cut.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job reveal">
+      <div class="job-meta mono">
+        <span>Aug 2021 — Apr 2024</span>
+        <span>Remote</span>
+      </div>
+      <div class="job-body">
+        <h3>Astound Digital <span>Software Engineer</span></h3>
+        <p class="job-ctx">Enterprise e-commerce engineering for Skechers, Nike and Under Armour — web, mobile and retail PoS.</p>
+        <ul>
+          <li><b>Seven storefront modules</b> across the full stack, including the ERP–storefront–CRM sync that kept inventory and order state consistent.</li>
+          <li><b>Checkout experiments</b> — owned the hypothesis and instrumentation. Measured on completed checkouts, not click-throughs.</li>
+          <li><b>Payments</b> — Apple Pay, Razorpay and Stripe against sub-1% failure targets, with alerting tuned ahead of global sale events.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job reveal">
+      <div class="job-meta mono">
+        <span>Jan 2021 — Jun 2021</span>
+        <span>Ahmedabad</span>
+      </div>
+      <div class="job-body">
+        <h3>IIHT <span>Jr. Software Engineer, Trainee</span></h3>
+        <ul>
+          <li>CNN image classifier on GCP behind a Flask + SQL inference pipeline. Scraping pipeline into GCP buckets.</li>
+        </ul>
+      </div>
+    </article>
+  </section>
+
+  <section class="section wrap" id="notes">
+    <header class="sec-head reveal">
+      <span class="sec-num mono">02</span>
+      <h2 class="sec-title">Field notes</h2>
+      <span class="sec-note mono">Decisions, not duties</span>
+    </header>
+    <div class="notes">
+      <figure class="note reveal">
+        <span class="note-id mono">N—01</span>
+        <h3>The concierge test that killed a quarter-long build.</h3>
+        <p>Before engineering committed to a rules engine for eligibility, a manual concierge test showed it wasn't worth building. The build never started.</p>
+      </figure>
+      <figure class="note reveal">
+        <span class="note-id mono">N—02</span>
+        <h3>No answer beats a wrong one.</h3>
+        <p>An explicit confidence floor on generated answers. Below it, ranked links. Retrieval quality is checked against a golden-question set, every release.</p>
+      </figure>
+      <figure class="note reveal">
+        <span class="note-id mono">N—03</span>
+        <h3>Sequence by what breaks someone's day.</h3>
+        <p>A legacy replatform ordered by member-facing risk. Registration and renewals moved first; reporting waited.</p>
+      </figure>
+      <figure class="note reveal">
+        <span class="note-id mono">N—04</span>
+        <h3>Failure modes belong in the spec.</h3>
+        <p>What happens when a third-party system is simply down is a product decision — written before the sprint, not discovered three sprints later.</p>
+      </figure>
+      <figure class="note reveal">
+        <span class="note-id mono">N—05</span>
+        <h3>A holdout before a victory lap.</h3>
+        <p>Personalization lift was only called once the holdout made it clearly attributable.</p>
+      </figure>
+      <figure class="note reveal">
+        <span class="note-id mono">N—06</span>
+        <h3>Ask why they moved, not what they clicked.</h3>
+        <p>JTBD switch interviews for the questions dashboards can't answer. Discovery as a standing practice, not a phase.</p>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section wrap" id="toolkit">
+    <header class="sec-head reveal">
+      <span class="sec-num mono">03</span>
+      <h2 class="sec-title">Toolkit</h2>
+      <span class="sec-note mono">Working set</span>
+    </header>
+    <div class="kit reveal">
+      <div><h4 class="mono">AI product</h4><p>RAG and retrieval design — chunking, metadata filtering, reranking. Eval sets and regression suites for LLM features. Hallucination guardrails, confidence fallbacks, human-in-the-loop review, cost/latency trade-offs.</p></div>
+      <div><h4 class="mono">Discovery</h4><p>JTBD and switch interviews, opportunity solution trees, assumption mapping, concierge and Wizard-of-Oz tests, Kano, survey design.</p></div>
+      <div><h4 class="mono">Delivery</h4><p>Scrum, Kanban, RICE, MoSCoW, WSJF, OKRs, story mapping, PRDs and technical decision records, API specs, release planning.</p></div>
+      <div><h4 class="mono">Data</h4><p>GA4, Amplitude, Metabase, Power BI, SQL, A/B test design, funnel and cohort analysis, HEART.</p></div>
+      <div><h4 class="mono">Hands-on</h4><p>Python, Flask, Django, JavaScript, MongoDB, GCP, TensorFlow, REST API design.</p></div>
+      <div><h4 class="mono">Education</h4><p>MBA, International Business &amp; Finance, IIT Patna — pursuing. M.Sc. (CGPA 9.75) and B.Sc. (CGPA 8.5), Computer Application &amp; IT, Indus University.</p></div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="writing">
+    <header class="sec-head reveal">
+      <span class="sec-num mono">04</span>
+      <h2 class="sec-title">Writing</h2>
+      <a class="sec-note mono link" href="blog.html">All essays →</a>
+    </header>
+    <div class="reads">
+      <a class="read reveal" href="https://medium.com/@vanshid/generative-ai-what-it-is-why-it-matters-and-how-businesses-are-actually-using-it-b1c0b585dc66" target="_blank" rel="noopener">
+        <span class="read-tag mono">AI &amp; LLM</span>
+        <span class="read-title">Generative AI: what it is, why it matters, and how businesses are actually using it</span>
+        <span class="read-meta mono">Medium · Sep 2026</span>
+      </a>
+      <a class="read reveal" href="https://medium.com/@vanshid/zero-trust-sase-the-biggest-shift-in-enterprise-networking-since-the-internet-f64c7d6f6fe0" target="_blank" rel="noopener">
+        <span class="read-tag mono">Security</span>
+        <span class="read-title">Zero Trust &amp; SASE: the biggest shift in enterprise networking since the internet</span>
+        <span class="read-meta mono">Medium · Jul 2026</span>
+      </a>
+      <a class="read reveal" href="https://medium.com/@vanshid/product-management-building-products-is-easy-building-value-is-hard-33bf43f98741" target="_blank" rel="noopener">
+        <span class="read-tag mono">Product</span>
+        <span class="read-title">Product management: building products is easy, building value is hard</span>
+        <span class="read-meta mono">Medium · May 2026</span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="colophon">
+  <div class="wrap">
+    <p class="colo-big">Let's talk about<br><em>the hard part.</em></p>
+    <div class="colo-grid mono">
+      <a href="mailto:vanshid1904@gmail.com">vanshid1904@gmail.com</a>
+      <a href="https://www.linkedin.com/in/vanshid/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="https://github.com/vanshid" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://medium.com/@vanshid" target="_blank" rel="noopener">Medium ↗</a>
+      <a href="https://www.instagram.com/coffeecodeculture" target="_blank" rel="noopener">Instagram ↗</a>
+      <a href="vanshi_dalal_pm_resume.pdf" target="_blank" rel="noopener">Resume ↗</a>
+    </div>
+    <div class="colo-foot mono">
+      <span>© 2026 Vanshi Dalal</span>
+      <span>Set in Instrument Serif, Inter Tight &amp; JetBrains Mono</span>
+    </div>
+  </div>
+</footer>
 
 <script src="script.js"></script>
 </body>

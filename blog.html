@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="color-scheme" content="dark" />
-<meta name="theme-color" content="#0A0A11" />
+<meta name="theme-color" content="#0B0B0C" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png" />
 <link rel="icon" href="favicon-16.png" sizes="16x16" type="image/png" />
@@ -14,123 +14,136 @@
 <link rel="canonical" href="https://vanshid.space/blog.html" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 
-<canvas id="bg-field" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
 
-<div class="blog-page">
-
-  <nav class="nav">
-    <span class="wordmark">Vanshi Dalal</span>
-    <span class="nav-links">
-      <a class="nav-link" href="index.html">home</a>
-      <a class="nav-link" href="vanshi_dalal_pm_resume.pdf" target="_blank" rel="noopener">resume</a>
-    </span>
-  </nav>
-
-  <div class="blog-hero">
-    <h1>Writing</h1>
-    <p>Notes on AI, security architecture and product — mostly the parts that don't make it into a roadmap doc.</p>
+<header class="masthead">
+  <div class="wrap masthead-row">
+    <a class="mark" href="index.html">Vanshi Dalal</a>
+    <span class="mast-meta mono hide-sm">Writing</span>
+    <span class="mast-meta mono hide-md">Ahmedabad · Remote · <span id="clock">IST</span></span>
+    <nav class="mast-nav mono" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="vanshi_dalal_pm_resume.pdf" target="_blank" rel="noopener">Resume ↗</a>
+    </nav>
   </div>
+</header>
 
-  <div class="blog-sections">
+<main>
 
-  <div class="blog-section">
-    <div class="blog-section-head">
-      <span class="blog-eyebrow ai">AI &amp; LLM</span>
-      <h2>Generative AI &amp; NLP</h2>
+  <section class="blog-hero wrap">
+    <div class="hero-index mono reveal">
+      <span>Essays</span>
+      <span>AI / Security / Product</span>
     </div>
-    <div class="blog-grid">
-      <a class="blog-card" href="https://medium.com/@vanshid/generative-ai-what-it-is-why-it-matters-and-how-businesses-are-actually-using-it-b1c0b585dc66" target="_blank" rel="noopener">
-        <img class="blog-thumb" src="blog-images/genai.jpg" alt="" loading="lazy">
-        <span class="blog-card-title">Generative AI: what it is, why it matters, and how businesses are actually using it</span>
-        <span class="blog-card-excerpt">"Having access to Generative AI isn't the same as creating value with it" — successful implementations begin with a real business problem, not the technology.</span>
-        <span class="blog-card-meta">Medium · Sep 3, 2026</span>
+    <h1 class="hero-title reveal">Writing<em>.</em></h1>
+    <p class="hero-lede reveal">Notes on AI, security architecture and product — mostly the parts that don't make it into a roadmap doc.</p>
+  </section>
+
+  <section class="section wrap">
+    <header class="sec-head reveal">
+      <span class="sec-num mono">01</span>
+      <h2 class="sec-title">Generative AI &amp; NLP</h2>
+      <span class="sec-note mono">3 essays</span>
+    </header>
+    <div class="cards">
+      <a class="card reveal" href="https://medium.com/@vanshid/generative-ai-what-it-is-why-it-matters-and-how-businesses-are-actually-using-it-b1c0b585dc66" target="_blank" rel="noopener">
+        <span class="card-img"><img src="blog-images/genai.jpg" alt="" loading="lazy"></span>
+        <span class="card-title">Generative AI: what it is, why it matters, and how businesses are actually using it</span>
+        <span class="card-excerpt">Having access to generative AI isn't the same as creating value with it — successful implementations begin with a real business problem, not the technology.</span>
+        <span class="card-meta mono">Medium · Sep 3, 2026</span>
       </a>
-      <a class="blog-card" href="https://medium.com/@vanshid/nlp-architecture-from-tokenization-to-transformers-3b67cdd61f2b" target="_blank" rel="noopener">
-        <img class="blog-thumb" src="blog-images/nlp.jpg" alt="" loading="lazy">
-        <span class="blog-card-title">NLP architecture: from tokenization to transformers</span>
-        <span class="blog-card-meta">Medium</span>
+      <a class="card reveal" href="https://medium.com/@vanshid/nlp-architecture-from-tokenization-to-transformers-3b67cdd61f2b" target="_blank" rel="noopener">
+        <span class="card-img"><img src="blog-images/nlp.jpg" alt="" loading="lazy"></span>
+        <span class="card-title">NLP architecture: from tokenization to transformers</span>
+        <span class="card-meta mono">Medium</span>
       </a>
-      <a class="blog-card" href="https://medium.com/@vanshid/mastering-ai-prompts-turning-questions-into-powerful-results-90d9b0e3a906" target="_blank" rel="noopener">
-        <img class="blog-thumb" src="blog-images/prompts.jpg" alt="" loading="lazy">
-        <span class="blog-card-title">Mastering AI prompts: turning questions into powerful results</span>
-        <span class="blog-card-meta">Medium</span>
+      <a class="card reveal" href="https://medium.com/@vanshid/mastering-ai-prompts-turning-questions-into-powerful-results-90d9b0e3a906" target="_blank" rel="noopener">
+        <span class="card-img"><img src="blog-images/prompts.jpg" alt="" loading="lazy"></span>
+        <span class="card-title">Mastering AI prompts: turning questions into powerful results</span>
+        <span class="card-meta mono">Medium</span>
       </a>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <header class="sec-head reveal">
+      <span class="sec-num mono">02</span>
+      <h2 class="sec-title">Cybersecurity &amp; hacking</h2>
+      <span class="sec-note mono">4 essays</span>
+    </header>
+    <div class="cards">
+      <a class="card reveal" href="https://medium.com/@vanshid/zero-trust-sase-the-biggest-shift-in-enterprise-networking-since-the-internet-f64c7d6f6fe0" target="_blank" rel="noopener">
+        <span class="card-img"><img src="blog-images/zerotrust.jpg" alt="" loading="lazy"></span>
+        <span class="card-title">Zero Trust &amp; SASE: the biggest shift in enterprise networking since the internet</span>
+        <span class="card-excerpt">Identity is the new perimeter — how Zero Trust and SASE architectures replace firewall-centric approaches for cloud-first environments.</span>
+        <span class="card-meta mono">Medium · Jul 27, 2026</span>
+      </a>
+      <a class="card reveal" href="https://medium.com/@vanshid/the-18-000-mistake-why-small-businesses-can-no-longer-ignore-zero-trust-sase-b5d103574777" target="_blank" rel="noopener">
+        <span class="card-img"><img src="blog-images/18k.jpg" alt="" loading="lazy"></span>
+        <span class="card-title">The $18,000 mistake: why small businesses can no longer ignore Zero Trust &amp; SASE</span>
+        <span class="card-excerpt">How compromised credentials cascade into full organizational compromise — and why smaller orgs are attractive targets.</span>
+        <span class="card-meta mono">Medium · Jul 27, 2026</span>
+      </a>
+      <a class="card reveal" href="https://medium.com/@vanshid/part-i-behind-the-screens-a-practical-guide-to-how-hacking-really-works-20e6189881da" target="_blank" rel="noopener">
+        <span class="card-img"><img src="blog-images/hacking.jpg" alt="" loading="lazy"></span>
+        <span class="card-title">Part I: behind the screens — a practical guide to how hacking really works</span>
+        <span class="card-meta mono">Medium</span>
+      </a>
+      <a class="card reveal" href="https://medium.com/@vanshid/understanding-cybersecurity-architecture-technologies-and-flows-797b14acb6c2" target="_blank" rel="noopener">
+        <span class="card-img"><img src="blog-images/cybersec.jpg" alt="" loading="lazy"></span>
+        <span class="card-title">Understanding cybersecurity: architecture, technologies, and flows</span>
+        <span class="card-meta mono">Medium</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <header class="sec-head reveal">
+      <span class="sec-num mono">03</span>
+      <h2 class="sec-title">Product management</h2>
+      <span class="sec-note mono">2 essays</span>
+    </header>
+    <div class="cards">
+      <a class="card reveal" href="https://medium.com/@vanshid/product-management-building-products-is-easy-building-value-is-hard-33bf43f98741" target="_blank" rel="noopener">
+        <span class="card-img"><img src="blog-images/pmvalue.jpg" alt="" loading="lazy"></span>
+        <span class="card-title">Product management: building products is easy, building value is hard</span>
+        <span class="card-excerpt">Great products are built by understanding people better than everyone else — strategy is human-centered, not about shipping maximum features.</span>
+        <span class="card-meta mono">Medium · May 14, 2026</span>
+      </a>
+      <a class="card reveal" href="https://medium.com/@vanshid/assets-vs-d3b083df672d" target="_blank" rel="noopener">
+        <span class="card-img"><img src="blog-images/assets.jpg" alt="" loading="lazy"></span>
+        <span class="card-title">Assets vs. liabilities: the rich people game</span>
+        <span class="card-excerpt">What builds long-term value versus what silently drains it — most luxuries are liabilities in disguise.</span>
+        <span class="card-meta mono">Medium</span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="colophon">
+  <div class="wrap">
+    <p class="colo-big">Let's talk about<br><em>the hard part.</em></p>
+    <div class="colo-grid mono">
+      <a href="mailto:vanshid1904@gmail.com">vanshid1904@gmail.com</a>
+      <a href="https://www.linkedin.com/in/vanshid/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="https://github.com/vanshid" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://medium.com/@vanshid" target="_blank" rel="noopener">Medium ↗</a>
+      <a href="https://www.instagram.com/coffeecodeculture" target="_blank" rel="noopener">Instagram ↗</a>
+      <a href="vanshi_dalal_pm_resume.pdf" target="_blank" rel="noopener">Resume ↗</a>
+    </div>
+    <div class="colo-foot mono">
+      <span>© 2026 Vanshi Dalal</span>
+      <span>Set in Instrument Serif, Inter Tight &amp; JetBrains Mono</span>
     </div>
   </div>
-
-  <div class="blog-section">
-    <div class="blog-section-head">
-      <span class="blog-eyebrow sec">Security</span>
-      <h2>Cybersecurity &amp; hacking</h2>
-    </div>
-    <div class="blog-grid">
-      <a class="blog-card" href="https://medium.com/@vanshid/zero-trust-sase-the-biggest-shift-in-enterprise-networking-since-the-internet-f64c7d6f6fe0" target="_blank" rel="noopener">
-        <img class="blog-thumb" src="blog-images/zerotrust.jpg" alt="" loading="lazy">
-        <span class="blog-card-title">Zero Trust &amp; SASE: the biggest shift in enterprise networking since the internet</span>
-        <span class="blog-card-excerpt">"Identity is the new perimeter" — how Zero Trust and SASE architectures replace outdated, firewall-centric approaches for cloud-first environments.</span>
-        <span class="blog-card-meta">Medium · Jul 27, 2026</span>
-      </a>
-      <a class="blog-card" href="https://medium.com/@vanshid/the-18-000-mistake-why-small-businesses-can-no-longer-ignore-zero-trust-sase-b5d103574777" target="_blank" rel="noopener">
-        <img class="blog-thumb" src="blog-images/18k.jpg" alt="" loading="lazy">
-        <span class="blog-card-title">The $18,000 mistake: why small businesses can no longer ignore Zero Trust &amp; SASE</span>
-        <span class="blog-card-excerpt">A realistic scenario where compromised credentials cascade into full organizational compromise — smaller orgs are attractive targets precisely because they lack dedicated security resources.</span>
-        <span class="blog-card-meta">Medium · Jul 27, 2026</span>
-      </a>
-      <a class="blog-card" href="https://medium.com/@vanshid/part-i-behind-the-screens-a-practical-guide-to-how-hacking-really-works-20e6189881da" target="_blank" rel="noopener">
-        <img class="blog-thumb" src="blog-images/hacking.jpg" alt="" loading="lazy">
-        <span class="blog-card-title">Part I: behind the screens — a practical guide to how hacking really works</span>
-        <span class="blog-card-meta">Medium</span>
-      </a>
-      <a class="blog-card" href="https://medium.com/@vanshid/understanding-cybersecurity-architecture-technologies-and-flows-797b14acb6c2" target="_blank" rel="noopener">
-        <img class="blog-thumb" src="blog-images/cybersec.jpg" alt="" loading="lazy">
-        <span class="blog-card-title">Understanding cybersecurity: architecture, technologies, and flows</span>
-        <span class="blog-card-meta">Medium</span>
-      </a>
-    </div>
-  </div>
-
-  <div class="blog-section">
-    <div class="blog-section-head">
-      <span class="blog-eyebrow pm">Product</span>
-      <h2>Product management</h2>
-    </div>
-    <div class="blog-grid">
-      <a class="blog-card" href="https://medium.com/@vanshid/product-management-building-products-is-easy-building-value-is-hard-33bf43f98741" target="_blank" rel="noopener">
-        <img class="blog-thumb" src="blog-images/pmvalue.jpg" alt="" loading="lazy">
-        <span class="blog-card-title">Product management: building products is easy, building value is hard</span>
-        <span class="blog-card-excerpt">"Great products are built by understanding people better than everyone else" — product strategy is human-centered, not about shipping maximum features.</span>
-        <span class="blog-card-meta">Medium · May 14, 2026</span>
-      </a>
-      <a class="blog-card" href="https://medium.com/@vanshid/assets-vs-d3b083df672d" target="_blank" rel="noopener">
-        <img class="blog-thumb" src="blog-images/assets.jpg" alt="" loading="lazy">
-        <span class="blog-card-title">Assets vs. liabilities: the rich people game</span>
-        <span class="blog-card-excerpt">Dissecting what builds long-term value versus what silently drains it — most "luxuries" are liabilities in disguise.</span>
-        <span class="blog-card-meta">Medium</span>
-      </a>
-    </div>
-  </div>
-
-  </div>
-
-  <div style="flex:1"></div>
-
-  <footer class="site-footer">
-    <a class="footer-note" href="https://www.instagram.com/coffeecodeculture" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
-      instagram — @coffeecodeculture
-    </a>
-    <a class="coffee-link" href="mailto:vanshid1904@gmail.com">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v13H7l-3 3V4z"/><path d="M8 9h8M8 12.5h5"/></svg>
-      let's connect — vanshid1904@gmail.com
-    </a>
-  </footer>
-
-</div>
+</footer>
 
 <script src="script.js"></script>
 </body>
