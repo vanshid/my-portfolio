@@ -892,3 +892,19 @@ img, svg{ max-width: none; }
 @media (max-width: 760px){
   .sec-title, .sec-note{ grid-column: auto; }
 }
+
+.spec{
+  align-self: start;
+  padding: 4px 18px;
+  border: 1px solid var(--line-strong);
+  border-top: 2px solid var(--accent);
+  box-shadow: 6px 6px 0 #000;
+}
+.spec div{ align-items: baseline; padding: 12px 0; }
+.spec div:last-child{ border-bottom: 0; }
+.spec dd{ min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 760px){
+  .spec{ padding: 2px 14px; box-shadow: 4px 4px 0 #000; }
+}
+
+.spec{ background: #0E0A18; backdrop-filter: none; -webkit-backdrop-filter: none; }
